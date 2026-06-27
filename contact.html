@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — MONO.</title>
+    <meta name="description" content="Get in touch with the editors and curators of Mono. digital publication.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for minimal icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">M O N O .</a>
+
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle visual theme">
+                    <i class="fas fa-sun" id="theme-icon-light"></i>
+                    <i class="fas fa-moon" id="theme-icon-dark"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Contact Section -->
+        <section class="about-section page-about-section">
+            <div class="editorial-container">
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h2 class="section-title">Get in Touch</h2>
+                        <p class="about-text">
+                            Whether you want to contribute an essay, collaborate on a project, or simply share a
+                            perspective on modern design, our doors are open.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4 class="detail-title">Inquiries</h4>
+                                    <p class="detail-content"><a href="mailto:hello@mono.design">hello@mono.design</a>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <h4 class="detail-title">Telephone</h4>
+                                    <p class="detail-content"><a href="tel:+18005550190">+1 (800) 555-0190</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-location-dot"></i></div>
+                                <div>
+                                    <h4 class="detail-title">Studio Location</h4>
+                                    <p class="detail-content">100 Monolith Blvd, Suite 404<br>New York, NY 10001</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="newsletter-box">
+                        <h3 class="newsletter-title">Send a Message</h3>
+                        <p class="newsletter-desc">Fill out the form below, and our editors will respond within 48
+                            hours.</p>
+
+                        <form id="contact-form" class="write-post-form">
+                            <div class="form-group">
+                                <label for="contact-name">Your Name</label>
+                                <input type="text" id="contact-name" class="form-control"
+                                    placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" class="form-control"
+                                    placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" class="form-control post-content-textarea"
+                                    placeholder="Describe your inquiry..." required></textarea>
+                            </div>
+                            <button type="submit" class="publish-btn" style="margin-top: 0.5rem;">Send Message</button>
+                        </form>
+                        <div id="contact-success" class="newsletter-success-msg" style="margin-top: 1.5rem;">
+                            <i class="fas fa-check-circle"></i> Message sent successfully.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="editorial-container">
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 MONO. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <button class="back-to-top" id="btn-back-to-top" aria-label="Back to top">
+                    <span>Back to Top</span> <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal Toast Notification -->
+    <div class="toast" id="toast-notification">
+        <span id="toast-message">Notification message</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

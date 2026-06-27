@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article — MONO.</title>
+    <meta name="description" content="Read full article on MONO., the minimalist digital notebook.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for minimal icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-indicator" class="scroll-indicator"></div>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">M O N O .</a>
+
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle visual theme">
+                    <i class="fas fa-sun" id="theme-icon-light"></i>
+                    <i class="fas fa-moon" id="theme-icon-dark"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="post-page-content">
+
+        <!-- Back navigation header bar -->
+        <div class="post-navigation-bar">
+            <div class="editorial-container flex-header">
+                <a href="blogs.html" class="close-overlay-btn">
+                    <i class="fas fa-arrow-left"></i> <span>Back to Feed</span>
+                </a>
+                <div class="article-actions">
+                    <button class="icon-btn" id="btn-like-article" aria-label="Like article">
+                        <i class="far fa-heart"></i> <span id="like-count">0</span>
+                    </button>
+                    <button class="icon-btn" id="btn-share-article" aria-label="Share article">
+                        <i class="fas fa-share-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Full Article Details Container -->
+        <article class="full-article" id="full-article-root">
+            <!-- Dynamic Article Details Inserted Here by JS -->
+            <div class="article-container" style="padding: 10rem 0; text-align: center;">
+                <p>Loading article content...</p>
+            </div>
+        </article>
+
+        <!-- Comments Section -->
+        <section class="comments-section" id="comments-section-root">
+            <div class="article-container">
+                <h3 class="comments-heading">Discussion (<span id="comments-count">0</span>)</h3>
+
+                <form id="comment-form" class="comment-form">
+                    <div class="input-group">
+                        <input type="text" id="comment-author" class="comment-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="comment-text" class="comment-input comment-textarea"
+                            placeholder="Share your perspective..." required></textarea>
+                    </div>
+                    <button type="submit" class="comment-submit-btn">Post Comment</button>
+                </form>
+
+                <div class="comments-list" id="comments-list-root">
+                    <!-- Dynamic Comments Inserted Here by JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="editorial-container">
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 MONO. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <button class="back-to-top" id="btn-back-to-top" aria-label="Back to top">
+                    <span>Back to Top</span> <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal Toast Notification -->
+    <div class="toast" id="toast-notification">
+        <span id="toast-message">Notification message</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

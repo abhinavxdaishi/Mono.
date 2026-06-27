@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — MONO.</title>
+    <meta name="description"
+        content="About Mono. minimalist digital notebook, exploring design philosophy, modern architecture, and negative space.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for minimal icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">M O N O .</a>
+
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle visual theme">
+                    <i class="fas fa-sun" id="theme-icon-light"></i>
+                    <i class="fas fa-moon" id="theme-icon-dark"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about-section" class="about-section page-about-section">
+            <div class="editorial-container">
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h2 class="section-title">About Mono.</h2>
+                        <p class="about-text">
+                            Mono. is an independent digital notebook exploring design philosophy, modern architecture,
+                            and the pursuit of minimalist living. We believe in visual clarity, high-contrast ideas, and
+                            the power of negative space.
+                        </p>
+                        <p class="about-text">
+                            Created as a sanctuary from the colorful chaos of the modern web, Mono. strips down
+                            everything to its raw, monochromatic essentials.
+                        </p>
+                        <p class="about-text">
+                            Here, ideas are valued for their structural integrity. We compile observations,
+                            architectural reviews, and aesthetic guides intended for those who appreciate design
+                            quietude.
+                        </p>
+                    </div>
+                    <div class="newsletter-box">
+                        <h3 class="newsletter-title">Subscribe to the Courier</h3>
+                        <p class="newsletter-desc">Receive a monthly digest of articles, architectural highlights, and
+                            typographic studies straight to your email.</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <input type="email" id="newsletter-email" class="newsletter-input"
+                                placeholder="Your email address" required>
+                            <button type="submit" class="newsletter-btn">Subscribe</button>
+                        </form>
+                        <div id="newsletter-success" class="newsletter-success-msg">
+                            <i class="fas fa-check-circle"></i> Successfully subscribed to Mono. Courier.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="editorial-container">
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 MONO. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <button class="back-to-top" id="btn-back-to-top" aria-label="Back to top">
+                    <span>Back to Top</span> <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal Toast Notification -->
+    <div class="toast" id="toast-notification">
+        <span id="toast-message">Notification message</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
